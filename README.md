@@ -11,11 +11,6 @@ A GUI-based shop and player auction house plugin for [PowerNukkitX](https://gith
 - **Confirmation screens** — every purchase or sale goes through a confirmation GUI showing price, balance, and quantity before anything is charged.
 - **Persistent auctions** — active and expired-but-uncollected auction listings are saved to disk and reloaded on server restart.
 
-## Requirements
-
-- PowerNukkitX server
-- Built-in `CoinManager` economy system (balances, transfers, formatting, leaderboard) exposed via `Main.getPlugin().getCoinManager()` — no external economy plugin needed
-
 ## Commands
 
 | Command | Description | Permission |
@@ -34,12 +29,6 @@ A GUI-based shop and player auction house plugin for [PowerNukkitX](https://gith
 | `/topcoin` | Show the top 10 richest players | none (usable by console too) |
 | `/addcoin <player> <amount>` | Add coins to a player's balance | `shop.admin` |
 | `/removecoin <player> <amount>` | Remove coins from a player's balance | `shop.admin` |
-
-### Available shop categories
-
-```
-blocks, ores, ingots, wood, redstone, containers, food, meat, tools, pvp, armor
-```
 
 ## How it works
 
