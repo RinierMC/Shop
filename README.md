@@ -36,7 +36,7 @@ A GUI-based shop and player auction house plugin for [PowerNukkitX](https://gith
 
 1. `/shop buy` opens a category menu (chest GUI). Selecting a category opens a paginated listing of buyable items.
 2. Clicking an item opens a quantity-selection confirmation screen (1 piece / 1–4 stacks for stackable items).
-3. Confirming checks the player's balance and inventory space, then charges coins and gives a clean, unmodified copy of the item (no shop lore or display name attached).
+3. Confirming checks the player's balance and inventory space, then charges coins and gives a clean, unmodified copy of the item 
 4. `/shop sell` opens the player's inventory in a sell GUI. Clicking a sellable item opens a confirmation screen showing price and total, then credits the player's balance on confirm.
 
 ### Auction House
