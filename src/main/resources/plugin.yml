@@ -1,0 +1,5 @@
+name: Shop
+version: "${pom.version}"
+api: 3.0.0
+author: 2kMcFloar
+main: Shop.Main
