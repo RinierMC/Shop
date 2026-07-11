@@ -68,5 +68,3 @@ shop:
     sell:
       diamond: 100.0
 ```
-
-Auction listings are persisted separately under `auction.items.*` and are managed automatically — you shouldn't need to edit this section by hand.
